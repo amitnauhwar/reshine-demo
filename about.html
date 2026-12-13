@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Reshine</title>
+<meta name="claude:search" content="About page of Reshine, a Hong Kong seller of certified pre-owned, factory-refurbished iPhones. Explains what CPO means, how the phones are refurbished, the promises to customers, and has a bulk-quote form for businesses.">
+<meta name="description" content="Who we are, what Certified Pre-Owned means, and phones for businesses.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="about">
+<div id="site-header"></div>
+<main id="main">
+  <section class="hero"><div class="wrap" style="display:block">
+    <span class="pill">About us</span>
+    <h1 style="margin-top:14px;max-width:820px">Good-as-new iPhone, without the grey-market gamble</h1>
+    <p class="lede">Hong Kong has plenty of second-hand phones. Few come with a clear history, a factory refurbishment and a real warranty. <span data-s="brand">Reshine</span> exists to make buying a pre-owned iPhone feel as safe as buying new.</p>
+  </div></section>
+
+  <section style="border-bottom:1px solid var(--line)"><div class="wrap trust" id="trust"></div></section>
+
+  <section class="band" id="cpo">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px">
+      <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:14px">
+        <h2>What Certified Pre-Owned means</h2>
+        <p class="muted">CPO is the industry term for a used device restored to a defined standard by an authorised refurbisher, then inspected and sold with a warranty. It is different from a second-hand phone sold as it is.</p>
+        <p class="muted">Our phones come from iFengPai's factory refurbishment programme. <span class="fill">[Confirm this wording, and anything said about iFengPai or Foxconn, against the distributor agreement]</span></p>
+      </div>
+      <div style="flex:1 1 380px" class="cols">
+        <div class="step"><small>Step 1</small><h3>Collected</h3><p class="muted">Through official trade-in channels.</p></div>
+        <div class="step"><small>Step 2</small><h3>Tested and repaired</h3><p class="muted">Faulty parts and worn batteries replaced.</p></div>
+        <div class="step"><small>Step 3</small><h3>Wiped and inspected</h3><p class="muted">Data erased, checked again before sealing.</p></div>
+        <div class="step"><small>Step 4</small><h3>Sealed and warrantied</h3><p class="muted">Covered for <span data-s="warrantyMonths">12</span> months by us.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tint">
+    <div class="wrap">
+      <h2>Our promises</h2>
+      <div class="cols">
+        <div class="box" style="background:#fff"><h3>Honest descriptions</h3><p class="muted" style="margin-top:6px">Every phone is sold as Certified Pre-Owned. Never "new", never "like new" without saying it's used.</p></div>
+        <div class="box" style="background:#fff"><h3>Real people on WhatsApp</h3><p class="muted" style="margin-top:6px">Questions before or after you buy go to a person in Hong Kong, not a bot.</p></div>
+        <div class="box" style="background:#fff"><h3>Fair if it goes wrong</h3><p class="muted" style="margin-top:6px"><span data-s="returnDays">14</span>-day returns and a <span data-s="warrantyMonths">12</span>-month warranty. See <a href="policies.html">our policies</a>.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="business">
+    <div class="wrap">
+      <div class="deal" style="align-items:flex-start">
+        <div class="copy" style="flex:1 1 340px"><h2>Phones for your team, crew or shop</h2><p>Volume pricing for companies, ship managers and resellers: one invoice, one warranty contact, mixed models welcome.</p></div>
+        <form class="form-grid" name="bulk-quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-title="Bulk quote request" data-thanks="Thanks! We'll reply with a quote within one working day." style="flex:1 1 420px">
+          <input type="hidden" name="form-name" value="bulk-quote">
+          <p hidden><label>Leave empty <input name="bot-field"></label></p>
+          <label class="field" style="color:#B9C7BF">Company<input name="company" required autocomplete="organization"></label>
+          <label class="field" style="color:#B9C7BF">Your name<input name="name" required autocomplete="name"></label>
+          <label class="field" style="color:#B9C7BF">Email or WhatsApp<input name="contact" required></label>
+          <label class="field full" style="color:#B9C7BF">Models and quantities<textarea name="need" required placeholder="e.g. 20 × iPhone 14 128GB, 5 × iPhone 15 Pro 256GB"></textarea></label>
+          <div class="full"><button class="btn btn-primary" type="submit">Request a bulk quote</button></div>
+          <div data-msg hidden></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="site-footer"></div>
+<script src="assets/catalog.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

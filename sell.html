@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sell your iPhone | Reshine</title>
+<meta name="claude:search" content="Trade-in page of a Hong Kong certified pre-owned iPhone shop. People describe their old iPhone's model, storage and condition and send it for a quote. Three-step explainer and a form.">
+<meta name="description" content="Sell or trade in your iPhone in Hong Kong. Tell us the model and condition and get a quote.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="sell">
+<div id="site-header"></div>
+<main id="main">
+  <section class="hero"><div class="wrap" style="display:block">
+    <span class="pill">Sell or trade in</span>
+    <h1 style="margin-top:14px;max-width:760px">Turn your old iPhone into cash</h1>
+    <p class="lede">Tell us what you have and we'll send a quote within one working day. No obligation, and free collection anywhere in Hong Kong.</p>
+  </div></section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="cols" style="margin-top:0;margin-bottom:44px">
+        <div class="step"><small>Step 1</small><h3>Describe your phone</h3><p class="muted">Model, storage and honest condition. Photos help: we'll ask on WhatsApp.</p></div>
+        <div class="step"><small>Step 2</small><h3>Get your quote</h3><p class="muted">We reply within one working day by WhatsApp or email.</p></div>
+        <div class="step"><small>Step 3</small><h3>Get paid</h3><p class="muted">We collect and check the phone, then pay by FPS or bank transfer.</p></div>
+      </div>
+
+      <form class="box form-grid" name="trade-in" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-title="Trade-in quote request" data-thanks="Thanks! We'll send your quote within one working day." style="max-width:880px;margin:0 auto;padding:28px">
+        <input type="hidden" name="form-name" value="trade-in">
+        <p hidden><label>Leave empty <input name="bot-field"></label></p>
+        <h2 class="full" style="font-size:28px">Get a quote</h2>
+        <label class="field">Model<select name="model" id="sell-model" required><option value="">Choose your iPhone…</option></select></label>
+        <label class="field">Storage<select name="storage" required><option value="">Choose…</option><option>64GB</option><option>128GB</option><option>256GB</option><option>512GB</option><option>1TB</option><option>Not sure</option></select></label>
+        <fieldset class="full" style="border:0;padding:0;margin:0">
+          <legend style="font-weight:500;font-size:14px;margin-bottom:8px">Condition</legend>
+          <div class="form-grid">
+            <label class="box" style="display:flex;gap:10px;cursor:pointer;padding:14px"><input type="radio" name="condition" value="Like new" required><span><b>Like new</b><br><span class="note">No marks, works perfectly</span></span></label>
+            <label class="box" style="display:flex;gap:10px;cursor:pointer;padding:14px"><input type="radio" name="condition" value="Good"><span><b>Good</b><br><span class="note">Light scratches, works perfectly</span></span></label>
+            <label class="box" style="display:flex;gap:10px;cursor:pointer;padding:14px"><input type="radio" name="condition" value="Fair"><span><b>Fair</b><br><span class="note">Visible wear or dents, works</span></span></label>
+            <label class="box" style="display:flex;gap:10px;cursor:pointer;padding:14px"><input type="radio" name="condition" value="Faulty"><span><b>Faulty</b><br><span class="note">Cracked, or something doesn't work</span></span></label>
+          </div>
+        </fieldset>
+        <label class="field">Battery health % (Settings › Battery)<input name="battery" inputmode="numeric" placeholder="e.g. 86"></label>
+        <label class="field">Is Find My iPhone off?<select name="find-my"><option>Not sure</option><option>Yes, it's off</option><option>No, still on</option></select></label>
+        <label class="field">Your name<input name="name" required autocomplete="name"></label>
+        <label class="field">WhatsApp number<input name="phone" type="tel" required autocomplete="tel" placeholder="e.g. 9123 4567"></label>
+        <label class="field full">Email (optional)<input name="email" type="email" autocomplete="email"></label>
+        <label class="field full">Anything else we should know?<textarea name="notes" placeholder="Repairs, missing box, how many phones…"></textarea></label>
+        <p class="note full">We use these details only to send your quote and arrange collection. See our <a href="policies.html#privacy">privacy policy</a>.</p>
+        <div class="full"><button class="btn btn-primary" type="submit">Request my quote</button></div>
+        <div data-msg hidden></div>
+      </form>
+    </div>
+  </section>
+</main>
+<div id="site-footer"></div>
+<script src="assets/catalog.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

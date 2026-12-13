@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All iPhone | Reshine</title>
+<meta name="claude:search" content="Shop page of a Hong Kong store for certified pre-owned iPhones. Shoppers filter by series, storage and price band, tick deals only, sort by price, and open a product. Grid of product cards with colour swatches and HK dollar prices.">
+<meta name="description" content="Shop Certified Pre-Owned iPhone 13, 14, 15 and 16 in Hong Kong. Filter by series, storage and price.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="shop">
+<div id="site-header"></div>
+<main id="main" class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span>Shop</span></nav>
+  <h1 id="shop-title" style="margin-bottom:24px">All iPhone</h1>
+  <div class="shop">
+    <form class="filters-col" id="filters" aria-label="Filters" onsubmit="return false">
+      <label style="font-weight:600"><input type="checkbox" id="f-deals"> Deals only</label>
+      <fieldset id="f-series"></fieldset>
+      <fieldset id="f-size"></fieldset>
+      <fieldset id="f-price"></fieldset>
+      <button class="link-btn" type="button" id="clear" style="align-self:flex-start">Clear all filters</button>
+    </form>
+    <div class="shop-main">
+      <div class="toolbar"><span class="muted" id="shop-count"></span>
+        <label class="muted" style="display:flex;align-items:center;gap:8px;font-size:14px">Sort <select class="plain" id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="newest">Newest series</option></select></label></div>
+      <div class="grid" id="shop-grid"></div>
+    </div>
+  </div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/catalog.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

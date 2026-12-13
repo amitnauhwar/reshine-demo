@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Certified Pre-Owned iPhone | Reshine</title>
+<meta name="claude:search" content="Product page of a Hong Kong online shop for certified pre-owned iPhones. Shoppers pick storage and a colour preference, see the HK dollar price and any saving, add to cart or buy now, read and write reviews. White storefront with green accents.">
+<meta name="description" content="Factory-refurbished Certified Pre-Owned iPhone with warranty and free Hong Kong delivery.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="product">
+<div id="site-header"></div>
+<main id="main" class="wrap"><div id="pdp"><p style="padding:60px 0" class="muted">Loading…</p></div></main>
+
+<!-- Review form: kept here as plain HTML so Netlify Forms can detect it; the script moves it into the page. -->
+<form id="review-form" class="box form-grid" name="review" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-title="Product review" data-thanks="Thank you! Your review will appear once we've checked it's from a real order." hidden>
+  <input type="hidden" name="form-name" value="review">
+  <p hidden><label>Leave empty <input name="bot-field"></label></p>
+  <input type="hidden" name="product" value="">
+  <h3 class="full" style="font-size:20px">Write a review</h3>
+  <label class="field">Your name (shown as first name + initial)<input name="name" required autocomplete="name"></label>
+  <label class="field">Order number or phone used to order<input name="order" required></label>
+  <label class="field">Rating<select name="rating" required><option value="">Choose…</option><option>5 — Excellent</option><option>4 — Good</option><option>3 — OK</option><option>2 — Poor</option><option>1 — Bad</option></select></label>
+  <label class="field full">Your review<textarea name="review" required maxlength="1000"></textarea></label>
+  <div class="full"><button class="btn btn-dark" type="submit">Send review</button></div>
+  <div data-msg hidden></div>
+</form>
+
+<div id="site-footer"></div>
+<script src="assets/catalog.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
