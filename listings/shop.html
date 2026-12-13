@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Available iPhones | Reshine</title>
+<meta name="claude:search" content="Catalogue of individually listed certified pre-owned iPhones. Shoppers filter by model, storage, colour and price and sort by price or battery health; each card shows one phone's battery reading and exact price.">
+<meta name="description" content="Browse available certified pre-owned iPhones in Hong Kong. Each listing is one real phone.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="shop">
+<div id="hdr"></div>
+<main id="main">
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / Available iPhones</nav>
+  <div class="toolbar" style="margin-bottom:18px"><h1 style="font-size:clamp(32px,4vw,48px)">Available iPhones</h1><span class="muted" id="count"></span></div>
+  <div class="mobile-tools" style="margin-bottom:16px"><button class="btn btn-ghost" type="button" id="filters-btn" aria-controls="side" aria-expanded="false">Filters</button>
+    <label class="sr" for="sort-m">Sort</label><select class="sort" id="sort-m"><option value="new">Sort: newest</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="battery">Battery: highest first</option></select></div>
+  <div class="shop">
+    <aside class="side" id="side" aria-label="Filters">
+      <fieldset id="f-model"></fieldset><fieldset id="f-storage"></fieldset><fieldset id="f-colour"></fieldset><fieldset id="f-price"></fieldset>
+      <button class="link" type="button" id="clear" style="border:0;background:none;padding:8px 0;cursor:pointer;align-self:flex-start;font-size:15px">Clear all filters</button>
+    </aside>
+    <div class="main">
+      <div class="toolbar"><span class="muted">Each card is one real phone. Prices are exact.</span><span class="sortwrap"><label class="muted" style="font-size:14px">Sort <select class="sort"><option value="new">Newest listings</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="battery">Battery: highest first</option></select></label></span></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </div>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

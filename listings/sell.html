@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sell your iPhone | Reshine</title>
+<meta name="claude:search" content="Trade-in page where people describe their old iPhone's model, storage, condition and battery to get a quote on WhatsApp.">
+<meta name="description" content="Sell your iPhone to Reshine. Get a quote.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="sell">
+<div id="hdr"></div>
+<main id="main">
+<section class="hero-plain"><div class="wrap"><span class="eyebrow">SELL YOUR IPHONE</span><h1 style="font-size:clamp(32px,4vw,52px)">Get a quote for your old iPhone</h1><p class="lede">Tell us what you have. We reply within one working day, collect it free in Hong Kong, and pay by FPS once checked.</p></div></section>
+<section class="sec"><div class="wrap">
+  <form class="form" id="sell-form">
+    <label class="field">Model<select name="model" id="sell-model" required><option value="">Choose…</option></select></label>
+    <label class="field">Storage<select name="storage" required><option value="">Choose…</option><option>64GB</option><option>128GB</option><option>256GB</option><option>512GB</option><option>1TB</option></select></label>
+    <label class="field">Condition<select name="condition" required><option value="">Choose…</option><option>Like new</option><option>Light marks</option><option>Visible wear</option><option>Cracked or faulty</option></select></label>
+    <label class="field">Battery health % (Settings › Battery)<input name="battery" inputmode="numeric" placeholder="e.g. 88"></label>
+    <label class="field full">Your name<input name="name" required autocomplete="name"></label>
+    <div class="full"><button class="btn btn-green" type="submit">Get my quote</button></div>
+    <p class="msg ok full" id="sell-msg" hidden></p>
+  </form>
+</div></section>
+</main>
+<div id="ftr"></div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
